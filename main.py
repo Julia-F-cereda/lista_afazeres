@@ -34,16 +34,20 @@ while True:
 
     elif escolha == 3:
         concluida = input("qual tarefa voce concluiu?")
+        lista_anotado[concluida] = lista_anotado[concluida] + "x"
+        for percorrer in lista_anotado:
+            print(percorrer)
 
-        pass
+
+       
         
         
 
     elif escolha == 4:
-       remover = input("qual item voce quer remover?:")
-       lista_anotado.remove(remover)
-       for percorrer in lista_anotado:
-        print(percorrer)
+        remover = int(input("qual item voce quer remover?:"))
+        lista_anotado.remove(remover)
+        for percorrer in lista_anotado:
+            print(percorrer)
   
 
     elif escolha == 0:
