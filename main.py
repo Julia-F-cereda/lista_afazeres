@@ -29,7 +29,7 @@ while escolha in opcoes:
         salvar(lista_anotado)
         break
 
-    
+
     if escolha == 1:
 
         quantidade_tarefas = int(input("Quantas tarefas voce tem?:"))
@@ -55,7 +55,8 @@ while escolha in opcoes:
     elif escolha == 3:
         concluido = int(input("qual tarefa esta concluida?"))
         lista_anotado[concluido] = "[x]" + lista_anotado[concluido]
-        print(lista_anotado)
+        for percorrer in lista_anotado:
+            print(percorrer)
 
 
         
@@ -67,10 +68,7 @@ while escolha in opcoes:
         lista_anotado.pop(remover)
         print(lista_anotado)
 
-        
-
     
-        print("voce saiu do jogo")
 
     #with open ("afazeres.txt", "a") as f:
                # f.write(f"{lista_anotado}")
